@@ -6,11 +6,11 @@ Neste repositório, desenvolvemos o driver _smartlamp_, que tem como objetivo a 
 
 2 - **Compilação e Execução do Driver Mínimo**: [Compilar e rodar o driver mínimo no notebook](Compilar-e-rodar-o-driver-mínimo-no-notebook)
 
-3 - **Leitura da Mensagem pelo Driver**: [Fazer o driver ler uma mensagem pela porta serial](Fazer o driver ler uma mensagem pela porta serial)
+3 - **Leitura da Mensagem pelo Driver**: [Fazer o driver ler uma mensagem pela porta serial](Fazer-o-driver-ler-uma-mensagem-pela-porta-serial)
 
-4 - **Aplicação da Sysfs no Driver**: [Sysfs no driver](Sysfs no driver)
+4 - **Aplicação da Sysfs no Driver**: [Sysfs no driver](Sysfs-no-driver)
 
-5 - **Implementação do Envio e Recebimento de Comandos**: [Implementar envio e recebimento de comandos no driver](Implementar envio e recebimento de comandos no driver)
+5 - **Implementação do Envio e Recebimento de Comandos**: [Implementar envio e recebimento de comandos no driver](Implementar-envio-e-recebimento-de-comandos-no-driver)
 
 Durante essas etapas, vale ressaltar que foi necessário fazer algumas alterações no firmware do smartlamp.
 
