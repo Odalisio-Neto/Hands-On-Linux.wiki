@@ -6,7 +6,11 @@
 
 1. **Clonar o Projeto**
 
-Clone o repositório do projeto para o ambiente local: `git clone https://github.com/Odalisio-Neto/Hands-On-Linux.git`
+Clone o repositório do projeto para o ambiente local: 
+
+```
+git clone https://github.com/Odalisio-Neto/Hands-On-Linux.git`
+```
 
 2. **Encontrar o Driver**
 
