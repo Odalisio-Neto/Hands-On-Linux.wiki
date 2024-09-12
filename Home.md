@@ -4,7 +4,7 @@ Neste repositório, desenvolvemos o driver _smartlamp_, que tem como objetivo a 
 
 1 - Montagem do Protótipo e do Firmware: [Montar o protótipo ESP32 e firmware a partir das especificações](Montar-o-protótipo-ESP32-e-firmware-a-partir-das-especificações)
 
-2 - [Compilar e rodar o driver mínimo no notebook](Compilar e rodar o driver mínimo no notebook)
+2 - [Compilar e rodar o driver mínimo no notebook](Compilar-e-rodar-o-driver-mínimo-no-notebook)
 
 3 - [Fazer o driver ler uma mensagem pela porta serial](Fazer o driver ler uma mensagem pela porta serial)
 
