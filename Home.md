@@ -2,9 +2,9 @@
 
 Neste repositório, desenvolvemos o driver _smartlamp_, que tem como objetivo a comunicação com o ESP32 e o monitoramento do estado do LED. Durante o desenvolvimento do projeto, realizamos as seguintes tarefas:
 
-1 - **Montagem do Protótipo e do Firmware**: [Montar o protótipo ESP32 e firmware a partir das especificações](1.-Montar-o-protótipo-ESP32-e-firmware-a-partir-das-especificações)
+1 - **Montagem do Protótipo e do Firmware**: [Montar o protótipo ESP32 e firmware a partir das especificações](1)-Montar-o-protótipo-ESP32-e-firmware-a-partir-das-especificações)
 
-2 - **Compilação e Execução do Driver Mínimo**: [Compilar e rodar o driver mínimo no notebook](2.-Compilar-e-rodar-o-driver-mínimo-no-notebook)
+2 - **Compilação e Execução do Driver Mínimo**: [Compilar e rodar o driver mínimo no notebook](2)-Compilar-e-rodar-o-driver-mínimo-no-notebook)
 
 3 - **Leitura da Mensagem pelo Driver**: [Fazer o driver ler uma mensagem pela porta serial](Fazer-o-driver-ler-uma-mensagem-pela-porta-serial)
 
