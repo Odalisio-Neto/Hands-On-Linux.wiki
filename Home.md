@@ -8,13 +8,12 @@ Neste repositório, desenvolvemos o driver _smartlamp_, que tem como objetivo a 
 
 2.1.2 - **Leitura da Mensagem pelo Driver**: [Fazer o driver ler uma mensagem pela porta serial](2.1.2.-Fazer-o-driver-ler-uma-mensagem-pela-porta-serial)
 
+2.1.2 - **Leitura da Mensagem pelo Driver**: [Fazer o driver ler uma mensagem pela porta serial](2.1.2.-Fazer-o-driver-ler-uma-mensagem-pela-porta-serial)
+
 2.2 - **Escrever na Serial**: [Fazer o driver escrever uma mensagem pela porta serial](2.2.-Fazer-o-driver-escrever-uma-mensagem-pela-porta-serial)
 
+2.3 - **Aplicação da Sysfs no Driver**: [Sysfs no driver](2.3.-Sysfs-no-driver)
 
-
-4 - **Aplicação da Sysfs no Driver**: [Sysfs no driver](Sysfs-no-driver)
-
-5 - **Implementação do Envio e Recebimento de Comandos**: [Implementar envio e recebimento de comandos no driver](Implementar-envio-e-recebimento-de-comandos-no-driver)
 
 Durante essas etapas, vale ressaltar que foi necessário fazer algumas alterações no firmware do smartlamp.
 
